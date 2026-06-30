@@ -1,0 +1,17 @@
+state = {
+	id = 1082
+	name = "STATE_1082"
+	manpower = 1695975
+	state_category = town
+
+	history = {
+		owner = RAJ
+		add_core_of = RAJ
+	}
+
+	provinces = {
+		2002 10729 12868
+	}
+
+	local_supplies = 0.0
+}

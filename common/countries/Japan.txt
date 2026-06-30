@@ -1,0 +1,7 @@
+#use_legacy_ai_pp_spend = yes
+
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+
+# Teal-green so it stays distinct from TSR's deeper green.
+color = { 10 85 70 }

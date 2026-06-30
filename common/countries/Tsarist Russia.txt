@@ -1,0 +1,6 @@
+# Temporary country definition for the 1905 alt-history map pass.
+graphical_culture = eastern_european_gfx
+graphical_culture_2d = eastern_european_2d
+
+# Deep green for the map pass.
+color = { 10 70 10 }

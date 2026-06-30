@@ -1,0 +1,5 @@
+# Temporary country definition for the 1905 alt-history map pass.
+graphical_culture = western_european_gfx
+graphical_culture_2d = western_european_2d
+
+color = { 70 130 180 }

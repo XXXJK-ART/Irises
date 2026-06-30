@@ -1,0 +1,5 @@
+# Temporary country definition for the 1905 alt-history map pass.
+graphical_culture = asian_gfx
+graphical_culture_2d = asian_2d
+
+color = { 34 72 118 }
