@@ -1,4 +1,4 @@
-﻿bookmarks = {
+bookmarks = {
 	bookmark = {
 		name = "BLITZKRIEG_NAME"
 		desc = "BLITZKRIEG_DESC"
@@ -9,7 +9,7 @@
 	
 		FRA = {
 			history = FRA_BLITZKRIEG_DESC
-			ideology = democratic
+			ideology = neutrality
 			version = base_game
 			ideas={
 				FRA_victors_of_wwi
@@ -41,7 +41,7 @@
 		}
 		ENG = {
 			history = ENG_BLITZKRIEG_DESC
-			ideology = democratic
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				stiff_upper_lip
@@ -59,7 +59,7 @@
 		}
 		GER = {
 			history = GER_BLITZKRIEG_DESC
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			ideas = { #TODO_Danne Make sure these spirits display the proper numbers!
 				GER_mefo_bills_1939_fake_ns
@@ -72,7 +72,7 @@
 		}
 		ITA = {
 			history = ITA_BLITZKRIEG_DESC
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			ideas={
 				vittorio_emanuele_albania_ethiopia
@@ -87,7 +87,7 @@
 		}
 		JAP = {
 			history = JAP_BLITZKRIEG_DESC
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			override_leader_portrait = JAP_emperor_hirohito
 			ideas = {
@@ -103,10 +103,10 @@
 		}
 		SOV = {
 			history = SOV_BLITZKRIEG_DESC
-			ideology = communism
+			ideology = neutrality
 			version = base_game
 			ideas = {
-			
+				neutrality_idea
 			}
 			focuses = {
 				SOV_found_the_comecon
@@ -123,7 +123,7 @@
 		"CAN"={
 			minor = yes
 			history = "CAN_BLITZKRIEG_DESC"
-			ideology = democratic
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				CAN_great_depression_1
@@ -141,7 +141,7 @@
 			available = {  NOT = { has_dlc = "Thunder at Our Gates" } }
 			version = base_game
 			assume_not_played_if_missing_data = yes
-			ideology = democratic
+			ideology = neutrality
 			ideas = {
 				AST_great_depression_1
 			}
@@ -157,7 +157,7 @@
 			required_dlc  = { "Thunder at Our Gates" }
 			version = thunder_at_our_gates
 			assume_not_played_if_missing_data = yes
-			ideology = democratic
+			ideology = neutrality
 			ideas = {
 				AST_war_is_coming_spirit_fake
 				AST_australian_war_cabinet_idea
@@ -172,11 +172,11 @@
 		"NZL"={
 			minor = yes
 			history = "NZL_BLITZKRIEG_DESC"
-			ideology = democratic
+			ideology = neutrality
 			version = thunder_at_our_gates
 			assume_not_played_if_missing_data = yes
 			ideas = {
-				
+				neutrality_idea
 			}
 			focuses = {
 				NZL_bob_semple_tank
@@ -187,7 +187,7 @@
 		"SAF"={
 			minor = yes
 			history = "SAF_BLITZKRIEG_DESC"
-			ideology = democratic
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				SAF_ossewabrandwag
@@ -309,7 +309,7 @@
 			minor = yes
 			history = "PRC_BLITZKRIEG_DESC"
 			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
-			ideology = communism
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				PRC_the_long_march_1
@@ -327,7 +327,7 @@
 			minor = yes
 			history = "MAN_BLITZKRIEG_DESC"
 			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				MAN_kwantung_veto
@@ -345,7 +345,7 @@
 			minor = yes
 			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				CHI_long_term_economic_planning
@@ -361,7 +361,7 @@
 			minor = yes
 			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				CHI_long_term_economic_planning
@@ -377,7 +377,7 @@
 			minor = yes
 			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				CHI_long_term_economic_planning
@@ -393,7 +393,7 @@
 			minor = yes
 			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
 			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				CHI_long_term_economic_planning
@@ -428,7 +428,7 @@
 		"HOL"={
 			minor = yes
 			history = "NETHERLANDS_BLITZKRIEG_DESC"
-			ideology = democratic
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				HOL_wilhelmina
@@ -445,7 +445,7 @@
 		"SPR"={
 			minor = yes
 			history = "SPAIN_BLITZKRIEG_DESC"
-			ideology = fascism
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				SPA_carlism_4
@@ -461,7 +461,7 @@
 		"POR"={
 			minor = yes
 			history = "PORTUGAL_BLITZKRIEG_DESC"
-			ideology = democratic
+			ideology = neutrality
 			version = base_game
 			ideas = {
 				POR_volunteers_in_the_war_nationalist
@@ -591,10 +591,10 @@
 		"SWI"={
 			minor = yes
 			history = "SWI_BLITZKRIEG_DESC"
-			ideology = democratic
+			ideology = neutrality
 			version = base_game
 			ideas = {
-				
+				neutrality_idea
 			}
 			focuses = {
 				SWI_gotthard_union
@@ -621,7 +621,7 @@
 		SWE={
 			minor = yes
 			history = "SWE_BLITZKRIEG_DESC"
-			ideology = democratic
+			ideology = neutrality
 			required_dlc = { "Arms Against Tyranny" }
 			version = arms_against_tyranny
 			ideas = {
@@ -638,7 +638,7 @@
 		NOR={
 			minor = yes
 			history = "NOR_BLITZKRIEG_DESC"
-			ideology = democratic
+			ideology = neutrality
 			required_dlc = { "Arms Against Tyranny" }
 			version = arms_against_tyranny
 			ideas = {
@@ -655,7 +655,7 @@
 		DEN={
 			minor = yes
 			history = DEN_BLITZKRIEG_DESC
-			ideology = democratic
+			ideology = neutrality
 			available = { NOT = { has_dlc = "By Blood Alone" } }
 			version = base_game
 			ideas = {
@@ -672,7 +672,7 @@
 		DEN={
 			minor = yes
 			history = DEN_BLITZKRIEG_DESC
-			ideology = democratic
+			ideology = neutrality
 			required_dlc = { "By Blood Alone" }
 			version = by_blood_alone
 			ideas = {
@@ -689,7 +689,7 @@
 		ICE = {
 			minor = yes
 			history = ICE_BLITZKRIEG_DESC
-			ideology = democratic
+			ideology = neutrality
 			required_dlc = { "Arms Against Tyranny" }
 			version = arms_against_tyranny
 			ideas = {
@@ -723,7 +723,7 @@
 		CHL = {
 			minor = yes
 			history = CHL_BLITZKRIEG_DESC
-			ideology = democratic
+			ideology = neutrality
 			required_dlc = { "Trial of Allegiance" }
 			version = trial_of_allegiance
 			ideas = {
@@ -757,7 +757,7 @@
 		PAR = {
 			minor = yes
 			history = PAR_BLITZKRIEG_DESC
-			ideology = communism
+			ideology = neutrality
 			required_dlc = { "Trial of Allegiance" }
 			version = trial_of_allegiance
 			ideas = {
@@ -774,7 +774,7 @@
 		URG = {
 			minor = yes
 			history = URG_BLITZKRIEG_DESC
-			ideology = democratic
+			ideology = neutrality
 			required_dlc = { "Trial of Allegiance" }
 			version = trial_of_allegiance
 			ideas = {
@@ -825,7 +825,7 @@
 		BEL = {
 			minor = yes
 			history = BEL_GATHERING_STORM_DESC
-			ideology = democratic
+			ideology = neutrality
 			available = { 
 				NOT = {
 					has_dlc = "No Compromise, No Surrender"
@@ -847,7 +847,7 @@
 		BEL = {
 			minor = yes
 			history = BEL_GATHERING_STORM_DESC
-			ideology = democratic
+			ideology = neutrality
 			required_dlc = { "Gotterdammerung" "No Compromise, No Surrender" }
 			version = no_compromise_no_surrender
 			ideas = {
@@ -902,7 +902,7 @@
 			required_dlc = { "Graveyard of Empires" }
 			version = graveyard_of_empires
 			ideas = {
-				
+				neutrality_idea
 			}
 			focuses = {
 				PER_wether_the_storm
@@ -949,7 +949,7 @@
 			minor = yes
 			history = "PRC_BLITZKRIEG_DESC"
 			required_dlc = { "No Compromise, No Surrender" }
-			ideology = communism
+			ideology = neutrality
 			version = no_compromise_no_surrender
 			ideas = { #TODO_DANNE Needs to be fixed when we have settled all the modifiers
 				PRC_central_committee_1939_fake
@@ -966,7 +966,7 @@
 			minor = yes
 			required_dlc = { "No Compromise, No Surrender" }
 			history = "MAN_TSR_BLITZKRIEG_DESC"
-			ideology = fascism
+			ideology = neutrality
 			version = no_compromise_no_surrender
 			ideas = {
 				MAN_the_kangde_emperor
@@ -1079,7 +1079,7 @@
 			minor = yes
 			required_dlc = { "No Compromise, No Surrender" }
 			history = "WARLORDS_BLITZKRIEG_DESC"
-			ideology = communism
+			ideology = neutrality
 			version = no_compromise_no_surrender
 			ideas = {
 				SIK_soviet_military_cooperation

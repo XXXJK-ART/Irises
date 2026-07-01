@@ -1,0 +1,29 @@
+opinion_modifiers = {
+	IRISES_french_system_member = {
+		value = 50
+	}
+	IRISES_british_protection = {
+		value = 50
+	}
+	IRISES_russian_protection = {
+		value = 45
+	}
+	IRISES_russian_influence = {
+		value = 25
+	}
+	IRISES_secret_anti_french_understanding = {
+		value = 35
+	}
+	IRISES_dual_protection = {
+		value = 30
+	}
+	IRISES_cold_war_hostility = {
+		value = -50
+	}
+	IRISES_north_american_border_tension = {
+		value = -40
+	}
+	IRISES_trade_partner = {
+		value = 20
+	}
+}
