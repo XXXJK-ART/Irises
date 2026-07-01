@@ -169,23 +169,7 @@ if = { #DLC
 	184 = { set_state_flag = BUL_historical_bulgarian_claim_flag }
 	971 = { set_state_flag = BUL_historical_bulgarian_claim_flag }
 
-	#International Relations
-	add_opinion_modifier = { 
-		target = GRE
-		modifier = BFTB_incongruous_neighbors
-	}
-	add_opinion_modifier = { 
-		target = ROM
-		modifier = BFTB_incongruous_neighbors
-	}
-	add_opinion_modifier = { 
-		target = TUR
-		modifier = BFTB_incongruous_neighbors
-	}
-	add_opinion_modifier = { 
-		target = YUG
-		modifier = BFTB_incongruous_neighbors
-	}
+	# Irises 1905 Balkan relations are initialized by irises_starting_diplomacy.txt.
 
 	#DLC POLIICS
 	set_popularities = { #DLC

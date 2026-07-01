@@ -87,34 +87,6 @@ if = {
 	}
 }
 
-IF = {
-	limit = {
-		has_dlc = "Gotterdammerung"
-	}
-	give_guarantee = BEL
-}
-
-IF = {
-	limit = {
-		has_dlc = "Graveyard of Empires"
-	}
-	give_guarantee = IRQ
-}
-
-IRQ = {
-	give_military_access = ENG
-	IF = {
-		limit = {
-			has_dlc = "No Compromise, No Surrender"
-		}
-		diplomatic_relation = { 
-			country = ENG
-			relation = OFFER_AIR_BASE_ACCESS 
-			active = yes
-		}
-	}
-}
-
 set_research_slots = 4
 
 set_stability = 0.6
@@ -244,84 +216,7 @@ add_ideas = {
 
 set_convoys = 1000
 
-# DIPLOMACY
-if = {
-	limit = {
-		OR = {
-			has_dlc = "Together for Victory"
-			has_dlc = "Man the Guns"
-		}
-	}
-	set_autonomy = {
-		target = MAL
-		autonomous_state = autonomy_integrated_puppet
-	}
-	set_autonomy = {
-		target = RAJ
-		autonomous_state = autonomy_colony
-		freedom_level = 0.35
-	}
-	set_autonomy = {
-		target = OMA
-		autonomous_state = autonomy_colony
-		freedom_level = 0.35
-	}
-	set_autonomy = {
-		target = CAN
-		autonomous_state = autonomy_dominion
-		freedom_level = 0.4
-	}
-	set_autonomy = {
-		target = SAF
-		autonomous_state = autonomy_dominion
-		freedom_level = 0.4
-	}
-	set_autonomy = {
-		target = AST
-		autonomous_state = autonomy_dominion
-		freedom_level = 0.2
-	}
-	set_autonomy = {
-		target = NZL
-		autonomous_state = autonomy_dominion
-		freedom_level = 0.2
-	}
-	set_autonomy = {
-		target = BRM
-		autonomous_state = autonomy_colony
-		freedom_level = 0.2
-	}
-	#set_autonomy = {
-	#	target = EGY
-	#	autonomous_state = autonomy_dominion
-	#	freedom_level = 0.2
-	#}
-	set_autonomy = {
-		target = PAL
-		autonomous_state = autonomy_integrated_puppet
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = JOR
-		autonomous_state = autonomy_colony
-		freedom_level = 0.2
-	}
-	set_autonomy = {
-		target = KUW
-		autonomous_state = autonomy_integrated_puppet
-		freedom_level = 0.5
-	}
-
-	else = {
-		puppet = MAL
-		puppet = RAJ
-		puppet = JOR
-		puppet = PAL
-		#puppet = EGY
-		puppet = KUW
-		puppet = OMA
-	}
-}
+# Irises 1905 diplomacy is initialized from common/scripted_effects/irises_starting_diplomacy.txt.
 
 
 if = {
@@ -369,8 +264,6 @@ if = {
 	complete_national_focus = uk_industrial_focus
 	complete_national_focus = ENG_vickers_experimental_facility_focus
 	complete_national_focus = ENG_steady_as_she_goes
-
-	give_guarantee = POL
 
 	if = {
 		limit = {
@@ -600,30 +493,6 @@ set_popularities = {
 	fascism = 2
 	communism = 1
 }
-
-
-create_faction_from_template = faction_template_allies
-IF= {
-	limit = {
-		has_dlc = "No Compromise, No Surrender"
-	}
-	add_faction_goal_slot = {
-		category  = long_term
-		value = 1 
-	}
-}
-add_to_faction = ENG
-#add_to_faction = FRA
-add_to_faction = CAN
-add_to_faction = AST
-add_to_faction = NZL
-add_to_faction = SAF
-
-give_military_access = RAJ
-add_to_faction = RAJ		# Must be after puppet
-add_to_faction = MAL
-
-#give_guarantee = CZE
 
 # Order matters - here Chamberlain becomes starting leader
 recruit_character = ENG_oswald_mosley

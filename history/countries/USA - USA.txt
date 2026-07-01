@@ -42,12 +42,7 @@ if = {
 	}
 }
 
-IF = {
-	limit = {
-		has_dlc = "No Compromise, No Surrender"
-	}
-	create_faction_from_template = faction_template_usa_commonwealth
-}
+# The 1905 United States starts isolated; Irises does not use the vanilla USA commonwealth faction.
 
 set_research_slots = 4
 set_stability = 0.75
@@ -424,10 +419,7 @@ add_ideas = {
 
 
 # DIPLOMACY
-set_autonomy = {
-	target = PHI
-	autonomous_state =  autonomy_colony
-}
+# Irises 1905 diplomacy is initialized from common/scripted_effects/irises_starting_diplomacy.txt.
 
 1939.1.1 = {
 	set_politics = {

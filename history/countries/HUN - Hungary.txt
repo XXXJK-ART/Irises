@@ -157,28 +157,7 @@ IF = {
 	}
 
 	### OPINION MODIFIERS ###
-
-	add_opinion_modifier = {
-		target = GER
-		modifier = HUN_GER_trade_modifier
-	}	
-	GER = {
-		add_opinion_modifier = {
-			target = HUN
-			modifier = HUN_GER_trade_modifier
-		}	
-	}
-
-	add_opinion_modifier = {
-		target = POL
-		modifier = HUN_POL_friendship_modifier
-	}	
-	POL = {
-		add_opinion_modifier = {
-			target = HUN
-			modifier = HUN_POL_friendship_modifier
-		}	
-	}
+	# Vanilla 1936 diplomatic friendships are disabled for the Irises 1905 setup.
 
 	IF = {
 		limit = { has_dlc = "Arms Against Tyranny" }
@@ -319,18 +298,7 @@ IF = {
 
 }
 
-add_opinion_modifier = { 
-	target = CZE
-	modifier = BFTB_incongruous_neighbors
-}
-add_opinion_modifier = { 
-	target = ROM
-	modifier = BFTB_incongruous_neighbors
-}
-add_opinion_modifier = { 
-	target = YUG
-	modifier = BFTB_incongruous_neighbors
-}
+# Vanilla Balkan Pact relations are disabled for the Irises 1905 Balkan setup.
 
 # SETUP HUNGARIAN POLITICS
 set_politics = {
@@ -807,7 +775,6 @@ set_grand_doctrine = new_strategic_destruction
 	}
 	
 }
-
 
 
 

@@ -58,28 +58,7 @@ if = {
 	}
 }
 
-if = {
-	limit = {
-		OR = {
-			has_dlc = "Together for Victory"
-			has_dlc = "Man the Guns"
-		}
-	}
-	set_autonomy = {
-		target = SYR
-		autonomous_state = autonomy_colony
-		freedom_level = 0.5
-	}
-	set_autonomy = {
-		target = LEB
-		autonomous_state = autonomy_colony
-		freedom_level = 0.5
-	}
-	else = {
-		puppet = SYR
-		puppet = LEB
-	}
-}
+# Irises 1905 diplomacy is initialized from common/scripted_effects/irises_starting_diplomacy.txt.
 
 set_research_slots = 3
 IF = {
@@ -216,12 +195,6 @@ if = {
 		armored_car1 = 1
 	}
 }
-if = {
-	limit = {
-		has_dlc = "Gotterdammerung"
-	}
-	give_guarantee = BEL
-}
 1939.1.1 = {
 
 	add_political_power = 899
@@ -255,10 +228,6 @@ if = {
 	complete_national_focus = FRA_go_with_britain
 	complete_national_focus = FRA_devalue_the_franc
 	complete_national_focus = FRA_invest_in_the_metropole
-
-	give_guarantee = POL
-	ENG = { add_to_faction = FRA }
-
 
 	if = {
 		limit = { has_dlc = "Man the Guns" }
@@ -435,10 +404,6 @@ add_ideas = {
 	FRA_political_violence
 	FRA_inefficient_economy_2
 }
-
-give_guarantee = CZE
-give_guarantee = YUG
-give_guarantee = ROM
 
 recruit_character = FRA_philippe_petain
 recruit_character = FRA_maurice_thorez

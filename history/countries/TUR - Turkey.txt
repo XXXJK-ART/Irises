@@ -220,26 +220,7 @@ if = {
 			set_state_flag = TUR_ideological_battleground_state
 		}
 	
-		add_opinion_modifier = { 
-			target = GRE
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = { 
-			target = ROM
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = { 
-			target = YUG
-			modifier = BFTB_balkan_pact_ally
-		}
-		add_opinion_modifier = { 
-			target = BUL
-			modifier = BFTB_balkan_pact_enemy
-		}
-		add_opinion_modifier = { 
-			target = HUN
-			modifier = BFTB_balkan_pact_enemy
-		}
+		# Irises 1905 Balkan relations are initialized by irises_starting_diplomacy.txt.
 	}
 
 	if = { 
