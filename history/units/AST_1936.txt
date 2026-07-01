@@ -160,6 +160,7 @@ instant_effect = {
 		industrial_manufacturer = mio:AST_lithgow_arms_organization
 	}
 
+	}
 	ELSE = {
 		add_equipment_production = {
 			equipment = {

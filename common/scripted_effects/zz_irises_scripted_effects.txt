@@ -1,0 +1,6 @@
+# Minimal shared scripted effects for Irises.
+# Keep this file separate from the vanilla 00_scripted_effects.txt so we do not
+# override core game effect definitions.
+
+IRISES_noop_effect = {
+}

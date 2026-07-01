@@ -1,6 +1,0 @@
-# Minimal shared scripted effects for Irises.
-# Keep this file free of vanilla country/DLC setup so the 1905 scenario does not
-# inherit 1936/1939 assumptions through replace_path.
-
-IRISES_noop_effect = {
-}

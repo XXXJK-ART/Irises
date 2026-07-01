@@ -1,0 +1,451 @@
+Abkhazia
+Afar
+Afghanistan
+Ainu
+Albania
+Algeria
+Altay
+Andalusia
+Angola
+Argentina
+Armenia
+Assyria
+Atjeh
+Australia
+Austria
+Azerbaijan
+Bahamas
+Bahrain
+Bali
+Balochistan
+Bangladesh
+Barotseland
+Bashkortostan
+Bavaria
+Belarus
+Belgium
+Belize
+Benishangul-Gumuz
+Bhutan
+Biafra
+Bohmen Mahren
+Bolivia
+Bosnia
+Botswana
+Bougainville
+Brazil
+British Antilles
+British Raj
+Brittany
+Brunei
+Bukharan Republic
+Bulgaria
+Burma
+Burundi
+Buryatia
+Byzantium
+Cabo Verde
+California
+Cambodia
+Cameroon
+Canada
+Catalonia
+Cayenne
+Central African Republic
+Central Indian Provinces
+Chad
+Champa
+Champasak
+Charrua
+Chechnya Ingushetia
+Chile
+China
+Chukotka
+Chuvashia
+Colombia
+colors
+ComChina
+Congo
+Corsica
+cosmetic
+Costa Rica
+Crimea
+Croatia
+CSA
+Cuba
+Curacao
+Cyprus
+Czechoslovakia
+D01
+D02
+D03
+D04
+D05
+D06
+D07
+D08
+D09
+D10
+D11
+D12
+D13
+D14
+D15
+D16
+D17
+D18
+D19
+D20
+D21
+D22
+D23
+D24
+D25
+D26
+D27
+D28
+D29
+D30
+D31
+D32
+D33
+D34
+D35
+D36
+D37
+D38
+D39
+D40
+D41
+D42
+D43
+D44
+D45
+D46
+D47
+D48
+D49
+D50
+D51
+D52
+D53
+D54
+D55
+D56
+D57
+D58
+D59
+D60
+D61
+D62
+D63
+D64
+D65
+D66
+D67
+D68
+D69
+D70
+D71
+D72
+D73
+D74
+D75
+Dagestan
+Dahomey
+Danzig
+Denmark
+Djibouti
+Dominican Republic
+Don Republic
+East Germany
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Estonia
+Ethiopia
+Evenkia
+Ezo Republic
+Fareastern Republic
+Federation of South Arabia
+Fiji
+Finland
+Formosa
+France
+Gabon
+Galicia
+Galicia and Lodomeria
+Gambela
+Gambia
+Gansu Ma
+Generalgouvernement
+Georgia
+Germany
+Ghana
+Gowa
+Great Qing
+Greece
+Greenland
+Guadeloupe
+Guam
+Guangdong
+Guangxi
+Guarani
+Guatemla
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Hanover
+Harar
+Hawaii
+Hebei-Chahar
+Herzegovina
+Hesse
+Holland
+Honduras
+Hungary
+Hyderabad
+Iceland
+Inca
+Indian Federation
+Indonesia
+Inuit
+Iraq
+Ireland
+Israel
+Isthmo Amerindia
+Italian East Africa
+Italy
+Itza
+Ivory Coast
+Jamaica
+Jan Mayen
+Japan
+Jordan
+Kabardino Balkaria
+Kalat
+Kalmykia
+Karakalpakstan
+Karelia
+Kashmir
+Kashubia
+Katanga
+Kazakhstan
+Kenya
+Khakassia
+Khalistan
+Khiva
+Khotan Ma
+Kolhapur and Deccan States
+Komi
+Korea
+Kosovo
+Kuban Republic
+Kumul Khanate
+Kurdistan
+Kuwait
+Kyrgyzstan
+Laos
+Latvia
+Lebanon
+Liberia
+Libya
+Lithuania
+Lombardy Venetia
+Luxemburg
+Macedonia
+Madagascar
+Madras States
+Malawi
+Malaysia
+Maldives
+Mali
+Malta
+Manchukou
+Manipur
+Mariel
+Mauritania
+Maya
+Mecklenburg
+Mengkukuo
+Mexico
+Micronesia
+Miskito
+Moldova
+Mongolia
+Montenegro
+Morocco
+Mozambique
+Mysore
+Nahua
+Namibia
+Navarra
+Nenetsia
+Nepal
+New Zealand
+Nicaragua
+Niger
+Nigeria
+Ningxia Ma
+North Ossetia
+North Western Frontier States
+Northern Ireland
+Norway
+Occitania
+Okinawa
+Oman
+Omani Imamate
+Oromo
+Ostyak Vogulia
+Pakistan
+Palau
+Palestine
+Panama
+Papal States
+Papua New Guinea
+Paraguay
+Partisans
+Pashtunistan
+Persia
+Peru
+Philippine Second Republic
+Philippines
+Poland
+Pontianak
+Portugal
+Prussia
+Puerto Rico
+Qatar
+Qemant
+Quebec
+Rajputana
+Rapa Nui
+Reichskommisariat Anden
+Reichskommisariat Arabien
+Reichskommisariat Australasien
+Reichskommisariat Balkan
+Reichskommisariat Belgien
+Reichskommisariat Grossbritannien
+Reichskommisariat Grosshindustan
+Reichskommisariat Iberien
+Reichskommisariat Kaukasien
+Reichskommisariat Klein Venedig
+Reichskommisariat Kolumbus
+Reichskommisariat Mittelafrika
+Reichskommisariat Moskowien
+Reichskommisariat Niederlande
+Reichskommisariat Nordafrika
+Reichskommisariat Nordamerika
+Reichskommisariat Norwegen
+Reichskommisariat Ostasien
+Reichskommisariat Ostland
+Reichskommisariat Turkestan
+Reichskommisariat Ukraine
+Reichskommisariat Urals
+Reorganized National Government
+Republic of Congo
+Rhine Federation
+Rhineland
+Rif
+Rio Grande
+Romania
+Ruthenia
+Rwanda
+Sabah
+Sami
+Samoa
+Sarawak
+Sardinia Piedmont
+Saudi Arabia
+Saxony
+Schleswig-Holstein
+Scotland
+Senegal
+Serbia
+Shandong
+Shanxi
+Siak
+Siam
+Sichuan
+Sidamo
+Sierra Leone
+Sikkim
+Silesia
+Sindh
+Singapore
+Sinkiang
+Slovakia
+Slovenia
+Sokoto
+Solomon
+Somalia
+South Africa
+Soviet Union
+Spain
+Sri Lanka
+Sudan
+Sudetenland
+Suriname
+Sweden
+Switzerland
+Syria
+Tahiti
+Tajikistan
+Tannu Tuva
+Tanzania
+Tatarstan
+Taymyria
+Ternate
+Texas
+The Two Sicilies
+Thuringia
+Tibet
+Tigray
+Timor Leste
+Togo
+Transcaucasian Republic
+Transylvania
+Trieste
+Trinidad and Tobago
+Tsarist Russia
+Tunisia
+Turkey
+Turkmenistan
+Tuscany
+Udmurtia
+Uganda
+Ukraine
+United Arab Emirates
+United Baltic Duchy
+United Kingdom
+Upper Volta
+Uruguay
+USA
+USB
+Uzbekistan
+Vanuatu
+Venezula
+Vietnam
+Vladivostok
+Volga Germany
+Volhynia Knights
+Wales
+Welsh Argentina
+West Germany
+West Papua
+Western Indian States
+Western Sahara
+Wurtemberg
+Xian
+Xibei San Ma
+Yakutia
+Yamalia
+Yeman
+Yucatan
+Yugoslavia
+Yunnan
+Zambia
+Zimbabwe

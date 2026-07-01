@@ -1,0 +1,47 @@
+bookmarks = {
+	bookmark = {
+		name = "IRISES_1905_NAME"
+		desc = "IRISES_1905_DESC"
+		date = 1905.1.1
+		picture = "GFX_select_date_1936"
+		default_country = "QNG"
+		default = yes
+		filters = { new_content continent }
+
+		QNG = {
+			history = "IRISES_1905_QNG_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		ENG = {
+			history = "IRISES_1905_ENG_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		FRA = {
+			history = "IRISES_1905_FRA_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		GER = {
+			history = "IRISES_1905_GER_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		USA = {
+			history = "IRISES_1905_USA_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		JAP = {
+			history = "IRISES_1905_JAP_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		SOV = {
+			history = "IRISES_1905_SOV_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+	}
+}

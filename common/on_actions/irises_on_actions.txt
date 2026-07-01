@@ -1,7 +1,6 @@
 on_actions = {
 	on_startup = {
 		effect = {
-			IRISES_setup_starting_diplomacy = yes
 		}
 	}
 }

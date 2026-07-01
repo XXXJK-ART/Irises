@@ -491,7 +491,6 @@ if = {
 			has_dlc = "Man the Guns"
 		}
 		remove_ideas = MTG_naval_treaty_adherent
-		remove_naval_treaty_effect = yes
 	}
 
 	#adding ministers
