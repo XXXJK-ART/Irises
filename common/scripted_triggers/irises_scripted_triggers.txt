@@ -5,3 +5,100 @@ IRISES_always_yes = {
 IRISES_always_no = {
 	always = no
 }
+
+state_is_fully_controlled_by_ROOT_or_subject = {
+	custom_trigger_tooltip = {
+		tooltip = state_is_fully_controlled_by_ROOT_or_subject_tt
+		OR = {
+			is_fully_controlled_by = ROOT
+			controller = {
+				is_subject_of = ROOT
+				has_full_control_of_state = PREV
+			}
+		}
+	}
+}
+
+state_is_fully_controlled_by_ROOT_subject_or_faction_member = {
+	custom_trigger_tooltip = {
+		tooltip = state_is_fully_controlled_by_ROOT_subject_or_faction_member_tt
+		OR = {
+			is_fully_controlled_by = ROOT
+			controller = {
+				OR = {
+					is_subject_of = ROOT
+					is_in_faction_with = ROOT
+				}
+				has_full_control_of_state = PREV
+			}
+		}
+	}
+}
+
+is_chinese_warlord = {
+	OR = {
+		original_tag = GXC
+		original_tag = YUN
+		original_tag = SHX
+		original_tag = XSM
+		original_tag = SIK
+		original_tag = GDC
+		original_tag = SND
+		original_tag = SIC
+		original_tag = NXM
+		original_tag = GSM
+		original_tag = XIC
+		original_tag = KHM
+		original_tag = KUM
+		original_tag = HBC
+	}
+}
+
+is_chinese_warlord_tooltip = {
+	custom_trigger_tooltip = {
+		tooltip = is_chinese_warlord_tt
+		is_chinese_warlord = yes
+	}
+}
+
+WTT_is_chinese_warlord = {
+	is_chinese_warlord = yes
+}
+
+WTT_is_chinese_warlord_tooltip = {
+	custom_trigger_tooltip = {
+		tooltip = WTT_is_chinese_warlord_tt
+		WTT_is_chinese_warlord = yes
+	}
+}
+
+CHL_hub_of_the_revolution_trigger = {
+	hidden_trigger = {
+		tag = CHL
+		has_dlc = "Trial of Allegiance"
+		CHL = {
+			has_completed_focus = CHL_hub_of_the_world_revolution
+			exists = yes
+			is_subject = no
+			has_government = communism
+		}
+	}
+}
+
+is_literally_china = {
+	OR = {
+		tag = QNG
+		tag = CHI
+	}
+}
+
+has_any_byz_cosmetic_tag = {
+	OR = {
+		tag = BYZ
+		original_tag = BYZ
+	}
+}
+
+USA_robert_oppenheimer = {
+	has_character_flag = USA_oppenheimer_made_the_nuke_flag
+}

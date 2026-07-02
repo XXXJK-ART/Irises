@@ -3,7 +3,7 @@ state={
 	name="STATE_36"
 
 	history={
-		owner = FRA
+		owner = HOL
 		add_core_of = HOL
 		add_core_of = FRA
 		victory_points = {

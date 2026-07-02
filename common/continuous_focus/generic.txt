@@ -1,0 +1,8 @@
+continuous_focus_palette = {
+	id = irises_empty_continuous_focus
+	country = {
+		factor = 1
+	}
+	default = yes
+	reset_on_civilwar = no
+}

@@ -1,1 +1,0 @@
-# Intentionally empty. Irises disables vanilla country leader templates for the minimal 1905 boot pass.

@@ -15,7 +15,7 @@ bookmarks = {
 		}
 		ENG = {
 			history = "IRISES_1905_ENG_DESC"
-			ideology = neutrality
+			ideology = democratic
 			version = base_game
 		}
 		PRE = {
@@ -40,37 +40,12 @@ bookmarks = {
 		}
 		BYZ = {
 			history = "IRISES_1905_BYZ_DESC"
-			ideology = neutrality
+			ideology = democratic
 			version = base_game
 		}
 		USA = {
 			history = "IRISES_1905_USA_DESC"
-			ideology = neutrality
-			version = base_game
-		}
-		CSA = {
-			history = "IRISES_1905_CSA_DESC"
-			ideology = neutrality
-			version = base_game
-		}
-		TEX = {
-			history = "IRISES_1905_TEX_DESC"
-			ideology = neutrality
-			version = base_game
-		}
-		CAL = {
-			history = "IRISES_1905_CAL_DESC"
-			ideology = neutrality
-			version = base_game
-		}
-		NAT = {
-			history = "IRISES_1905_NAT_DESC"
-			ideology = neutrality
-			version = base_game
-		}
-		MEX = {
-			history = "IRISES_1905_MEX_DESC"
-			ideology = neutrality
+			ideology = democratic
 			version = base_game
 		}
 		effect = {

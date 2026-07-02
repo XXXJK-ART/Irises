@@ -11,6 +11,18 @@ opinion_modifiers = {
 	IRISES_russian_influence = {
 		value = 25
 	}
+	IRISES_french_influence = {
+		value = 25
+	}
+	IRISES_pro_british_leaning = {
+		value = 20
+	}
+	IRISES_japanese_sphere = {
+		value = 25
+	}
+	IRISES_quad_protection = {
+		value = 25
+	}
 	IRISES_secret_anti_french_understanding = {
 		value = 35
 	}

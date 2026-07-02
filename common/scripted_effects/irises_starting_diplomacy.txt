@@ -31,7 +31,7 @@ IRISES_setup_starting_diplomacy = {
 			}
 		}
 
-		# French sphere
+		# Continental Treaty System: public French-led bloc.
 		if = {
 			limit = { country_exists = FRA country_exists = ITA }
 			FRA = {
@@ -39,10 +39,7 @@ IRISES_setup_starting_diplomacy = {
 				add_opinion_modifier = { target = ITA modifier = IRISES_french_system_member }
 			}
 			ITA = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
-			if = {
-				limit = { FRA = { is_in_faction = yes } ITA = { is_in_faction = no } }
-				FRA = { add_to_faction = ITA }
-			}
+			if = { limit = { FRA = { is_in_faction = yes } ITA = { is_in_faction = no } } FRA = { add_to_faction = ITA } }
 		}
 		if = {
 			limit = { country_exists = FRA country_exists = TTS }
@@ -51,10 +48,7 @@ IRISES_setup_starting_diplomacy = {
 				add_opinion_modifier = { target = TTS modifier = IRISES_french_system_member }
 			}
 			TTS = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
-			if = {
-				limit = { FRA = { is_in_faction = yes } TTS = { is_in_faction = no } }
-				FRA = { add_to_faction = TTS }
-			}
+			if = { limit = { FRA = { is_in_faction = yes } TTS = { is_in_faction = no } } FRA = { add_to_faction = TTS } }
 		}
 		if = {
 			limit = { country_exists = FRA country_exists = SPR }
@@ -63,22 +57,16 @@ IRISES_setup_starting_diplomacy = {
 				add_opinion_modifier = { target = SPR modifier = IRISES_french_system_member }
 			}
 			SPR = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
-			if = {
-				limit = { FRA = { is_in_faction = yes } SPR = { is_in_faction = no } }
-				FRA = { add_to_faction = SPR }
-			}
+			if = { limit = { FRA = { is_in_faction = yes } SPR = { is_in_faction = no } } FRA = { add_to_faction = SPR } }
 		}
 		if = {
-			limit = { country_exists = FRA country_exists = RHE }
+			limit = { country_exists = FRA country_exists = HOL }
 			FRA = {
-				set_autonomy = { target = RHE autonomy_state = autonomy_puppet end_wars = no end_civil_wars = no }
-				add_opinion_modifier = { target = RHE modifier = IRISES_french_system_member }
+				set_autonomy = { target = HOL autonomy_state = autonomy_puppet end_wars = no end_civil_wars = no }
+				add_opinion_modifier = { target = HOL modifier = IRISES_french_system_member }
 			}
-			RHE = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
-			if = {
-				limit = { FRA = { is_in_faction = yes } RHE = { is_in_faction = no } }
-				FRA = { add_to_faction = RHE }
-			}
+			HOL = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
+			if = { limit = { FRA = { is_in_faction = yes } HOL = { is_in_faction = no } } FRA = { add_to_faction = HOL } }
 		}
 		if = {
 			limit = { country_exists = FRA country_exists = POL }
@@ -87,37 +75,19 @@ IRISES_setup_starting_diplomacy = {
 				add_opinion_modifier = { target = POL modifier = IRISES_french_system_member }
 			}
 			POL = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
-			if = {
-				limit = { FRA = { is_in_faction = yes } POL = { is_in_faction = no } }
-				FRA = { add_to_faction = POL }
-			}
+			if = { limit = { FRA = { is_in_faction = yes } POL = { is_in_faction = no } } FRA = { add_to_faction = POL } }
 		}
 		if = {
-			limit = { country_exists = FRA country_exists = SWI }
+			limit = { country_exists = FRA country_exists = RHE }
 			FRA = {
-				set_autonomy = { target = SWI autonomy_state = autonomy_dominion end_wars = no end_civil_wars = no }
-				add_opinion_modifier = { target = SWI modifier = IRISES_french_system_member }
+				set_autonomy = { target = RHE autonomy_state = autonomy_puppet end_wars = no end_civil_wars = no }
+				add_opinion_modifier = { target = RHE modifier = IRISES_french_system_member }
 			}
-			SWI = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
-			if = {
-				limit = { FRA = { is_in_faction = yes } SWI = { is_in_faction = no } }
-				FRA = { add_to_faction = SWI }
-			}
-		}
-		if = {
-			limit = { country_exists = FRA country_exists = TRE }
-			FRA = {
-				set_autonomy = { target = TRE autonomy_state = autonomy_integrated_puppet end_wars = no end_civil_wars = no }
-				add_opinion_modifier = { target = TRE modifier = IRISES_french_system_member }
-			}
-			TRE = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
-			if = {
-				limit = { FRA = { is_in_faction = yes } TRE = { is_in_faction = no } }
-				FRA = { add_to_faction = TRE }
-			}
+			RHE = { add_opinion_modifier = { target = FRA modifier = IRISES_french_system_member } }
+			if = { limit = { FRA = { is_in_faction = yes } RHE = { is_in_faction = no } } FRA = { add_to_faction = RHE } }
 		}
 
-		# British sphere
+		# Commonwealth: public British-led bloc.
 		if = {
 			limit = { country_exists = ENG country_exists = CAN }
 			ENG = {
@@ -125,10 +95,7 @@ IRISES_setup_starting_diplomacy = {
 				add_opinion_modifier = { target = CAN modifier = IRISES_british_protection }
 			}
 			CAN = { add_opinion_modifier = { target = ENG modifier = IRISES_british_protection } }
-			if = {
-				limit = { ENG = { is_in_faction = yes } CAN = { is_in_faction = no } }
-				ENG = { add_to_faction = CAN }
-			}
+			if = { limit = { ENG = { is_in_faction = yes } CAN = { is_in_faction = no } } ENG = { add_to_faction = CAN } }
 		}
 		if = {
 			limit = { country_exists = ENG country_exists = AST }
@@ -137,10 +104,7 @@ IRISES_setup_starting_diplomacy = {
 				add_opinion_modifier = { target = AST modifier = IRISES_british_protection }
 			}
 			AST = { add_opinion_modifier = { target = ENG modifier = IRISES_british_protection } }
-			if = {
-				limit = { ENG = { is_in_faction = yes } AST = { is_in_faction = no } }
-				ENG = { add_to_faction = AST }
-			}
+			if = { limit = { ENG = { is_in_faction = yes } AST = { is_in_faction = no } } ENG = { add_to_faction = AST } }
 		}
 		if = {
 			limit = { country_exists = ENG country_exists = NZL }
@@ -149,10 +113,7 @@ IRISES_setup_starting_diplomacy = {
 				add_opinion_modifier = { target = NZL modifier = IRISES_british_protection }
 			}
 			NZL = { add_opinion_modifier = { target = ENG modifier = IRISES_british_protection } }
-			if = {
-				limit = { ENG = { is_in_faction = yes } NZL = { is_in_faction = no } }
-				ENG = { add_to_faction = NZL }
-			}
+			if = { limit = { ENG = { is_in_faction = yes } NZL = { is_in_faction = no } } ENG = { add_to_faction = NZL } }
 		}
 		if = {
 			limit = { country_exists = ENG country_exists = SAF }
@@ -161,142 +122,37 @@ IRISES_setup_starting_diplomacy = {
 				add_opinion_modifier = { target = SAF modifier = IRISES_british_protection }
 			}
 			SAF = { add_opinion_modifier = { target = ENG modifier = IRISES_british_protection } }
-			if = {
-				limit = { ENG = { is_in_faction = yes } SAF = { is_in_faction = no } }
-				ENG = { add_to_faction = SAF }
-			}
-		}
-		if = {
-			limit = { country_exists = ENG country_exists = RAJ }
-			ENG = {
-				set_autonomy = { target = RAJ autonomy_state = autonomy_colony end_wars = no end_civil_wars = no }
-				add_opinion_modifier = { target = RAJ modifier = IRISES_british_protection }
-			}
-			RAJ = { add_opinion_modifier = { target = ENG modifier = IRISES_british_protection } }
-			if = {
-				limit = { ENG = { is_in_faction = yes } RAJ = { is_in_faction = no } }
-				ENG = { add_to_faction = RAJ }
-			}
-		}
-		if = {
-			limit = { country_exists = ENG country_exists = CSA }
-			ENG = {
-				set_autonomy = { target = CSA autonomy_state = autonomy_puppet end_wars = no end_civil_wars = no }
-				add_opinion_modifier = { target = CSA modifier = IRISES_british_protection }
-			}
-			CSA = { add_opinion_modifier = { target = ENG modifier = IRISES_british_protection } }
-			if = {
-				limit = { ENG = { is_in_faction = yes } CSA = { is_in_faction = no } }
-				ENG = { add_to_faction = CSA }
-			}
-		}
-		if = {
-			limit = { country_exists = ENG country_exists = JAP }
-			ENG = { add_opinion_modifier = { target = JAP modifier = IRISES_trade_partner } }
-			JAP = { add_opinion_modifier = { target = ENG modifier = IRISES_trade_partner } }
-			if = {
-				limit = { ENG = { is_in_faction = yes } JAP = { is_in_faction = no } }
-				ENG = { add_to_faction = JAP }
-			}
-		}
-		if = {
-			limit = { country_exists = ENG country_exists = TEX }
-			ENG = { add_opinion_modifier = { target = TEX modifier = IRISES_dual_protection } }
-			TEX = { add_opinion_modifier = { target = ENG modifier = IRISES_dual_protection } }
-			if = {
-				limit = { ENG = { is_in_faction = yes } TEX = { is_in_faction = no } }
-				ENG = { add_to_faction = TEX }
-			}
-		}
-		if = {
-			limit = { country_exists = FRA country_exists = TEX }
-			FRA = { add_opinion_modifier = { target = TEX modifier = IRISES_dual_protection } }
-			TEX = { add_opinion_modifier = { target = FRA modifier = IRISES_dual_protection } }
-		}
-		if = {
-			limit = { country_exists = ENG country_exists = GRE }
-			ENG = {
-				set_autonomy = { target = GRE autonomy_state = autonomy_dominion end_wars = no end_civil_wars = no }
-				add_opinion_modifier = { target = GRE modifier = IRISES_british_protection }
-			}
-			GRE = { add_opinion_modifier = { target = ENG modifier = IRISES_british_protection } }
+			if = { limit = { ENG = { is_in_faction = yes } SAF = { is_in_faction = no } } ENG = { add_to_faction = SAF } }
 		}
 
-		# Russian protection and anti-French understandings
-		if = {
-			limit = { country_exists = TSR country_exists = BYZ }
-			TSR = {
-				set_autonomy = { target = BYZ autonomy_state = autonomy_puppet end_wars = no end_civil_wars = no }
-				add_opinion_modifier = { target = BYZ modifier = IRISES_russian_protection }
-			}
-			BYZ = { add_opinion_modifier = { target = TSR modifier = IRISES_russian_protection } }
-		}
-		if = {
-			limit = { country_exists = TSR country_exists = SER }
-			TSR = { add_opinion_modifier = { target = SER modifier = IRISES_russian_influence } }
-			SER = { add_opinion_modifier = { target = TSR modifier = IRISES_russian_influence } }
-		}
-		if = {
-			limit = { country_exists = TSR country_exists = BUL }
-			TSR = { add_opinion_modifier = { target = BUL modifier = IRISES_russian_influence } }
-			BUL = { add_opinion_modifier = { target = TSR modifier = IRISES_russian_influence } }
-		}
-		if = {
-			limit = { country_exists = TSR country_exists = MNT }
-			TSR = { add_opinion_modifier = { target = MNT modifier = IRISES_russian_influence } }
-			MNT = { add_opinion_modifier = { target = TSR modifier = IRISES_russian_influence } }
-		}
-		if = {
-			limit = { country_exists = PRE country_exists = TSR }
-			PRE = { add_opinion_modifier = { target = TSR modifier = IRISES_secret_anti_french_understanding } }
-			TSR = { add_opinion_modifier = { target = PRE modifier = IRISES_secret_anti_french_understanding } }
-		}
-		if = {
-			limit = { country_exists = PRE country_exists = TUR }
-			PRE = { add_opinion_modifier = { target = TUR modifier = IRISES_secret_anti_french_understanding } }
-			TUR = { add_opinion_modifier = { target = PRE modifier = IRISES_secret_anti_french_understanding } }
-		}
-		if = {
-			limit = { country_exists = PRE country_exists = FRA }
-			PRE = { add_opinion_modifier = { target = FRA modifier = IRISES_cold_war_hostility } }
-			FRA = { add_opinion_modifier = { target = PRE modifier = IRISES_cold_war_hostility } }
-		}
-		if = {
-			limit = { country_exists = TSR country_exists = FRA }
-			TSR = { add_opinion_modifier = { target = FRA modifier = IRISES_cold_war_hostility } }
-			FRA = { add_opinion_modifier = { target = TSR modifier = IRISES_cold_war_hostility } }
-		}
+		# Informal influence and protection relationships.
+		if = { limit = { country_exists = FRA country_exists = SWI } FRA = { add_opinion_modifier = { target = SWI modifier = IRISES_french_influence } } SWI = { add_opinion_modifier = { target = FRA modifier = IRISES_french_influence } } }
+		if = { limit = { country_exists = TSR country_exists = BYZ } TSR = { add_opinion_modifier = { target = BYZ modifier = IRISES_russian_protection } } BYZ = { add_opinion_modifier = { target = TSR modifier = IRISES_russian_protection } } }
+		if = { limit = { country_exists = ENG country_exists = GRE } ENG = { add_opinion_modifier = { target = GRE modifier = IRISES_british_protection } } GRE = { add_opinion_modifier = { target = ENG modifier = IRISES_british_protection } } }
+		if = { limit = { country_exists = TSR country_exists = SER } TSR = { add_opinion_modifier = { target = SER modifier = IRISES_russian_influence } } SER = { add_opinion_modifier = { target = TSR modifier = IRISES_russian_influence } } }
+		if = { limit = { country_exists = TSR country_exists = BUL } TSR = { add_opinion_modifier = { target = BUL modifier = IRISES_russian_influence } } BUL = { add_opinion_modifier = { target = TSR modifier = IRISES_russian_influence } } }
+		if = { limit = { country_exists = TSR country_exists = MNT } TSR = { add_opinion_modifier = { target = MNT modifier = IRISES_russian_influence } } MNT = { add_opinion_modifier = { target = TSR modifier = IRISES_russian_influence } } }
+		if = { limit = { country_exists = FRA country_exists = ROM } FRA = { add_opinion_modifier = { target = ROM modifier = IRISES_french_influence } } ROM = { add_opinion_modifier = { target = FRA modifier = IRISES_french_influence } } }
+		if = { limit = { country_exists = FRA country_exists = MEX } FRA = { add_opinion_modifier = { target = MEX modifier = IRISES_french_influence } } MEX = { add_opinion_modifier = { target = FRA modifier = IRISES_french_influence } } }
+		if = { limit = { country_exists = ENG country_exists = BRA } ENG = { add_opinion_modifier = { target = BRA modifier = IRISES_pro_british_leaning } } BRA = { add_opinion_modifier = { target = ENG modifier = IRISES_pro_british_leaning } } }
+		if = { limit = { country_exists = ENG country_exists = CSA } ENG = { add_opinion_modifier = { target = CSA modifier = IRISES_pro_british_leaning } } CSA = { add_opinion_modifier = { target = ENG modifier = IRISES_pro_british_leaning } } }
+		if = { limit = { country_exists = ENG country_exists = JAP } ENG = { add_opinion_modifier = { target = JAP modifier = IRISES_trade_partner } } JAP = { add_opinion_modifier = { target = ENG modifier = IRISES_trade_partner } } }
+		if = { limit = { country_exists = JAP country_exists = KOR } JAP = { add_opinion_modifier = { target = KOR modifier = IRISES_japanese_sphere } } KOR = { add_opinion_modifier = { target = JAP modifier = IRISES_japanese_sphere } } }
+		if = { limit = { country_exists = ENG country_exists = TEX } ENG = { add_opinion_modifier = { target = TEX modifier = IRISES_dual_protection } } TEX = { add_opinion_modifier = { target = ENG modifier = IRISES_dual_protection } } }
+		if = { limit = { country_exists = FRA country_exists = TEX } FRA = { add_opinion_modifier = { target = TEX modifier = IRISES_dual_protection } } TEX = { add_opinion_modifier = { target = FRA modifier = IRISES_dual_protection } } }
+		if = { limit = { country_exists = CAL country_exists = USA } CAL = { add_opinion_modifier = { target = USA modifier = IRISES_quad_protection } } USA = { add_opinion_modifier = { target = CAL modifier = IRISES_quad_protection } } }
+		if = { limit = { country_exists = CAL country_exists = ENG } CAL = { add_opinion_modifier = { target = ENG modifier = IRISES_quad_protection } } ENG = { add_opinion_modifier = { target = CAL modifier = IRISES_quad_protection } } }
+		if = { limit = { country_exists = CAL country_exists = FRA } CAL = { add_opinion_modifier = { target = FRA modifier = IRISES_quad_protection } } FRA = { add_opinion_modifier = { target = CAL modifier = IRISES_quad_protection } } }
+		if = { limit = { country_exists = CAL country_exists = MEX } CAL = { add_opinion_modifier = { target = MEX modifier = IRISES_quad_protection } } MEX = { add_opinion_modifier = { target = CAL modifier = IRISES_quad_protection } } }
 
-		# North American fracture
-		if = {
-			limit = { country_exists = USA country_exists = CSA }
-			USA = { add_opinion_modifier = { target = CSA modifier = IRISES_north_american_border_tension } }
-			CSA = { add_opinion_modifier = { target = USA modifier = IRISES_north_american_border_tension } }
-		}
-		if = {
-			limit = { country_exists = USA country_exists = TEX }
-			USA = { add_opinion_modifier = { target = TEX modifier = IRISES_north_american_border_tension } }
-			TEX = { add_opinion_modifier = { target = USA modifier = IRISES_north_american_border_tension } }
-		}
-		if = {
-			limit = { country_exists = USA country_exists = NAT }
-			USA = { add_opinion_modifier = { target = NAT modifier = IRISES_north_american_border_tension } }
-			NAT = { add_opinion_modifier = { target = USA modifier = IRISES_north_american_border_tension } }
-		}
-		if = {
-			limit = { country_exists = USA country_exists = ENG }
-			USA = { add_opinion_modifier = { target = ENG modifier = IRISES_cold_war_hostility } }
-			ENG = { add_opinion_modifier = { target = USA modifier = IRISES_cold_war_hostility } }
-		}
-		if = {
-			limit = { country_exists = USA country_exists = FRA }
-			USA = { add_opinion_modifier = { target = FRA modifier = IRISES_cold_war_hostility } }
-			FRA = { add_opinion_modifier = { target = USA modifier = IRISES_cold_war_hostility } }
-		}
-		if = {
-			limit = { country_exists = NAT country_exists = CSA }
-			NAT = { add_opinion_modifier = { target = CSA modifier = IRISES_trade_partner } }
-			CSA = { add_opinion_modifier = { target = NAT modifier = IRISES_trade_partner } }
-		}
+		# Regional tensions and quiet understandings.
+		if = { limit = { country_exists = PRE country_exists = TSR } PRE = { add_opinion_modifier = { target = TSR modifier = IRISES_secret_anti_french_understanding } } TSR = { add_opinion_modifier = { target = PRE modifier = IRISES_secret_anti_french_understanding } } }
+		if = { limit = { country_exists = PRE country_exists = TUR } PRE = { add_opinion_modifier = { target = TUR modifier = IRISES_secret_anti_french_understanding } } TUR = { add_opinion_modifier = { target = PRE modifier = IRISES_secret_anti_french_understanding } } }
+		if = { limit = { country_exists = PRE country_exists = FRA } PRE = { add_opinion_modifier = { target = FRA modifier = IRISES_cold_war_hostility } } FRA = { add_opinion_modifier = { target = PRE modifier = IRISES_cold_war_hostility } } }
+		if = { limit = { country_exists = TSR country_exists = FRA } TSR = { add_opinion_modifier = { target = FRA modifier = IRISES_cold_war_hostility } } FRA = { add_opinion_modifier = { target = TSR modifier = IRISES_cold_war_hostility } } }
+		if = { limit = { country_exists = USA country_exists = CSA } USA = { add_opinion_modifier = { target = CSA modifier = IRISES_north_american_border_tension } } CSA = { add_opinion_modifier = { target = USA modifier = IRISES_north_american_border_tension } } }
+		if = { limit = { country_exists = USA country_exists = TEX } USA = { add_opinion_modifier = { target = TEX modifier = IRISES_north_american_border_tension } } TEX = { add_opinion_modifier = { target = USA modifier = IRISES_north_american_border_tension } } }
+		if = { limit = { country_exists = USA country_exists = NAT } USA = { add_opinion_modifier = { target = NAT modifier = IRISES_north_american_border_tension } } NAT = { add_opinion_modifier = { target = USA modifier = IRISES_north_american_border_tension } } }
+		if = { limit = { country_exists = NAT country_exists = CSA } NAT = { add_opinion_modifier = { target = CSA modifier = IRISES_trade_partner } } CSA = { add_opinion_modifier = { target = NAT modifier = IRISES_trade_partner } } }
 	}
 }

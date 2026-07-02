@@ -1,0 +1,12 @@
+# AI tank design placeholder for Irises.
+generic_light_tanks = {
+	category = land
+	blocked_for = { GER SOV ENG USA FRA JAP ITA HUN }
+	available_for = { }
+	roles = {
+		land_light_tank
+	}
+	priority = {
+		factor = 1
+	}
+}

@@ -5,4 +5,18 @@ focus_tree = {
 	}
 	default = yes
 	reset_on_civilwar = no
+	initial_show_position = {
+		focus = irises_empty_focus_root
+	}
+
+	focus = {
+		id = irises_empty_focus_root
+		icon = GFX_goal_generic_political_reform
+		x = 0
+		y = 0
+		cost = 10
+		available_if_capitulated = yes
+		completion_reward = {
+		}
+	}
 }

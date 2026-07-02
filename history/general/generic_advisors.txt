@@ -1,0 +1,5 @@
+every_possible_country = {
+	limit = {
+		always = no
+	}
+}

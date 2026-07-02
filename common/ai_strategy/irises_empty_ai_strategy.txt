@@ -1,1 +1,0 @@
-# Intentionally empty. Irises disables vanilla AI strategy plans for the minimal 1905 boot pass.

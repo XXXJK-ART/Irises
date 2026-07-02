@@ -1,14 +1,2 @@
-irises_hidden_decision_category = {
-	irises_placeholder_decision = {
-		icon = generic_political_discourse
-		allowed = {
-			always = no
-		}
-		visible = {
-			always = no
-		}
-		available = {
-			always = no
-		}
-	}
-}
+# Intentionally empty. Irises disables vanilla decisions for the minimal 1905 boot pass.
+
