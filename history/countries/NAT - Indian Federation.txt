@@ -1,4 +1,4 @@
-capital = 384
+﻿capital = 373
 
 set_politics = {
 	ruling_party = neutrality
@@ -9,8 +9,4 @@ set_politics = {
 
 set_popularities = {
 	neutrality = 100
-}
-
-set_technology = {
-	infantry_weapons = 1
 }

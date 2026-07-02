@@ -1,0 +1,7 @@
+IRISES_always_yes = {
+	always = yes
+}
+
+IRISES_always_no = {
+	always = no
+}

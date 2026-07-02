@@ -1,0 +1,14 @@
+irises_hidden_decision_category = {
+	irises_placeholder_decision = {
+		icon = generic_political_discourse
+		allowed = {
+			always = no
+		}
+		visible = {
+			always = no
+		}
+		available = {
+			always = no
+		}
+	}
+}

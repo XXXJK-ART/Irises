@@ -4,12 +4,12 @@ bookmarks = {
 		desc = "IRISES_1905_DESC"
 		date = 1905.1.1
 		picture = "GFX_select_date_1936"
-		default_country = "QNG"
+		default_country = "FRA"
 		default = yes
 		filters = { new_content continent }
 
-		QNG = {
-			history = "IRISES_1905_QNG_DESC"
+		FRA = {
+			history = "IRISES_1905_FRA_DESC"
 			ideology = neutrality
 			version = base_game
 		}
@@ -18,13 +18,28 @@ bookmarks = {
 			ideology = neutrality
 			version = base_game
 		}
-		FRA = {
-			history = "IRISES_1905_FRA_DESC"
+		PRE = {
+			history = "IRISES_1905_PRE_DESC"
 			ideology = neutrality
 			version = base_game
 		}
-		GER = {
-			history = "IRISES_1905_GER_DESC"
+		AUS = {
+			history = "IRISES_1905_AUS_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		TSR = {
+			history = "IRISES_1905_TSR_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		TUR = {
+			history = "IRISES_1905_TUR_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		BYZ = {
+			history = "IRISES_1905_BYZ_DESC"
 			ideology = neutrality
 			version = base_game
 		}
@@ -33,15 +48,33 @@ bookmarks = {
 			ideology = neutrality
 			version = base_game
 		}
-		JAP = {
-			history = "IRISES_1905_JAP_DESC"
+		CSA = {
+			history = "IRISES_1905_CSA_DESC"
 			ideology = neutrality
 			version = base_game
 		}
-		SOV = {
-			history = "IRISES_1905_SOV_DESC"
+		TEX = {
+			history = "IRISES_1905_TEX_DESC"
 			ideology = neutrality
 			version = base_game
+		}
+		CAL = {
+			history = "IRISES_1905_CAL_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		NAT = {
+			history = "IRISES_1905_NAT_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		MEX = {
+			history = "IRISES_1905_MEX_DESC"
+			ideology = neutrality
+			version = base_game
+		}
+		effect = {
+			randomize_weather = 22345
 		}
 	}
 }
